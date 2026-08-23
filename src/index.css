@@ -1,0 +1,770 @@
+@font-face {
+  font-family: 'CairoBlack';
+  src: url(Fonts/CairoBlack.ttf) format(TrueType);
+}
+@font-face {
+  font-family: 'CyberBank';
+  src: url(Fonts/CyberBank.otf) format(OpenType);
+}
+@font-face {
+  font-family: 'Rovelink';
+  src: url(Fonts/Rovelink.otf) format(OpenType);
+}
+:root{
+  --BackgroundColor:#ffffff; /* 60% Of The Website */
+  --Color:#000000; /* 30% Of The Website */
+  --SpecialHeadingColor:#ffc400; /* For The H1 And H2 Colors */
+  --BorderAndAnyShadowColor:#457b9d; /* 10% Of The Website */
+  --BorderAndAnyShadowColor5:#457b9d40;
+  --SeacoudSpecailColor:#64abd6;
+  --BackgroundColorDashboard:#d5d5d5;
+  --ColorDashboard:#1f1f1f;
+  --SpecialColorDashoard:#018417;
+  --MainFontFamily:'CairoBlack' , monospace ,sans-serif;
+  --HeadFontFamily:'Rovelink';
+  --FontSize: 15px;
+}
+html{
+  background-color: var(--BackgroundColor);
+  color:var(--Color);
+  font-size: var(--FontSize);
+  font-family: var(--MainFontFamily);
+  margin: 0;
+  padding: 0;
+  transition: all .3s ease;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+html::-webkit-scrollbar{
+  display: none;
+}
+html *{
+  transition: all .3s ease;
+}
+a{
+  text-decoration: none;
+  color: var(--Color);
+}
+h1.Logo ,.Logo{
+  font-size: calc(18px * 2.4);
+  margin: 0 2%;
+  padding: 0;
+  display: inline-block;
+  position: relative;
+  font-family: var(--HeadFontFamily);
+}
+li{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+h1.Logo::before ,.Logo::before{
+  width: 115%;
+  position: absolute;
+  height: 50%;
+  border-radius: 1rem;
+  left: 50%;
+  bottom: 20%;
+  translate: -50% -50%;
+  content: "";
+  z-index: -1;
+  background-color: var(--SpecialHeadingColor);
+}
+h1.Logo::after ,.Logo::after{
+  content: "NOX";
+  width: 15%;
+  text-align: center;
+  height: auto;
+  background-color: var(--SpecialHeadingColor);
+  padding: .5px 6px;
+  font-size: 12px;
+  position: absolute;
+  border-radius: 1rem;
+  bottom: -15%;
+  left: 0%;
+}
+span.Description , span.Note , .Description , .Note{
+  padding: 3px 30px;
+  border: 2px solid var(--BorderAndAnyShadowColor);
+  background-color: var(--BorderAndAnyShadowColor5);
+  border-radius: 2rem;
+  margin: 0px 10px;
+  font-size: 13px;
+}
+button.Button , button.Button.Outline:hover , .Button , .Button.Outline:hover {
+  padding: 2px 25px;
+  background-color: var(--BorderAndAnyShadowColor);
+  border: 2px solid var(--BorderAndAnyShadowColor);
+  margin: 0px 5px;
+  color: var(--Color);
+  font-family: var(--MainFontFamily);
+  border-radius: 10px;
+  position: relative;
+  transition: all .3s ease;
+  text-decoration: none;
+  font-size: 13px;
+}
+button.Button:hover , button.Button.Outline ,.Button:hover ,.Button.Outline {
+  background-color: transparent;
+}
+.SpecialHead{
+  color: var(--SpecialHeadingColor);
+  rotate:-15deg;
+  display: inline-block;
+  font-family:'Rovelink';
+  position: absolute;
+  top: -15%;
+  left: -5%;
+  text-shadow: 1px 1px 1px var(--Color) ;
+  font-size: 30px;
+}
+.HeaderOfTheSection{
+  display: flex;
+  width: 50%;
+  margin: 5% 0%;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0% 2%;
+  position: relative;
+}
+.HeaderOfTheSection::before{
+  width: 79%;
+  height: 2px;
+  background-color: var(--Color);
+  content: "";
+  position: absolute;
+  left: 51.5%;
+  top: 51%;
+  translate: -50% -50%;
+}
+.HeaderOfTheSection button{
+  padding: 4px 9px;
+  border-radius: 50%;
+  border: 1px solid var(--Color);
+  background-color: var(--BackgroundColor);
+  color: var(--Color);
+  transition: all .3s ease;
+  font-weight: 800;
+}
+.HeaderOfTheSection button:hover{
+  background-color: var(--Color);
+  color: var(--BackgroundColor);
+  rotate: 90deg;
+}
+.Section{
+  padding: 2% 0%;
+  width: 100%;
+  margin-bottom: 10%;
+  position: relative;
+  height: auto;
+  border-top: 1.5px solid var(--Color);
+}
+.Header{
+  height: 80vh;
+}
+.Header::after ,.Sqare.AboutSqare::after ,.About::after , .ProjectsAndExp::after ,.TechSection::after ,.Servise::after{
+  content: "01";
+  color: var(--BackgroundColor);
+  font-size: 100px;
+  font-family: 'CairoBlack';
+  text-shadow: 
+    1px 1px 1px var(--Color),
+    1px -1px 1px var(--Color),
+    -1px 1px 1px var(--Color),
+    -1px -1px 1px var(--Color)
+  ;
+  position: absolute;
+  bottom: -20%;
+  z-index: -1;
+  right: 0%;
+}
+.About::after{
+  content: "02";
+  bottom: -80%;
+}
+.ProjectsAndExp::after{
+  content: "03";
+  bottom: -20%;
+}
+.TechSection::after{
+  bottom: -40%;
+  content: "04";
+}
+.CheckBox{
+  position: relative;
+  display: inline-block;
+}
+.Ciricle{
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background-color: #ffc400;
+  position: relative;
+  margin-top: -1.5%;
+  margin-bottom: 2%;
+  display: inline-block;
+  transition: all .3s ease;
+}
+.Ciricle2{
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background-color: #457b9d;
+  position: absolute;
+  right: -97%;
+  top: 35%;
+  translate: -50% -50%;
+  transition: all .3s ease;
+  z-index: -1;
+}
+#CheckBox{
+  display: none;
+}
+#CheckBox:checked ~ .Ciricle2{
+  z-index: 1;
+}
+html:has(#CheckBox:checked){
+  --BackgroundColor:#000000; /* 60% Of The Website */
+  --Color:#ffffff; /* 30% Of The Website */
+  --SpecialHeadingColor:#457b9d; /* For The H1 And H2 Colors */
+  --BorderAndAnyShadowColor:#ffc400; /* 10% Of The Website */
+  --SeacoudSpecailColor:#dd9913;
+  --BackgroundColorDashboard:#1f1f1f;
+  --ColorDashboard:#f2f2f2;
+  --SpecialColorDashoard:#00c120;
+}
+.Outline{
+  background-color: transparent;
+  border: 2px dashed var(--Color);
+  width: 250px;
+  height: 250px;
+  position: absolute;
+  right: 8%;
+  top: 24%;
+  animation: rotate 10s linear infinite;
+}
+@keyframes rotate {
+  from{
+    rotate: 0deg;
+  }
+  to{
+    rotate: 360deg;
+  }
+}
+.Outline:hover{
+  animation-play-state: paused;
+}
+.HeaderImg{
+  width: 200px;
+  height: 350px;
+  position:absolute;
+  right: 1%;
+  top: 22.4%;
+  object-fit: cover;
+  object-position: top;
+}
+.Sqare{
+  width: 275px;
+  height: 250px;
+  background-color: var(--SpecialHeadingColor);
+  position:absolute;
+  right: -1%;
+  top: 38.5%;
+  border-radius: 10px;
+  border-bottom-right-radius: 0px;
+  border-top-right-radius: 0px;
+}
+.Date{
+  display: inline-block;
+  rotate: 270deg;
+  position: absolute;
+  right: -2.5%;
+  top: 10%;
+}
+.List{
+  display: flex;
+  list-style: none;
+  gap: 10px;
+  font-size: 13px;
+  align-items: center;
+  justify-content: space-between;
+  width: 40%;
+}
+.List li{
+  padding: 2px 7px;
+  transition: all .2s ease;
+  border-radius: 5px;
+  position: relative;
+}
+.List li::before{
+  content: "";
+  width: 100%;
+  height: 20%;
+  background-color: var(--SpecialHeadingColor);
+  position: absolute;
+  bottom: 10%;
+  left: 50%;
+  z-index: -1;
+  translate: -50% -50%;
+  border-radius: 1rem;
+}
+.List li:hover{
+  background-color: var(--SpecialHeadingColor);
+  color: var(--BackgroundColor);
+  scale: 1.03;
+}
+.List li:hover a{
+  color: var(--BackgroundColor);
+}
+.Button.WhoMe ,.Button.SeeProjects ,.Button.MyTech{
+  position:absolute;
+  bottom: 1%;
+  height: auto;
+  width: auto;
+  padding: 3px 12px;
+  border-radius: 50%;
+  border: 1.5px solid var(--Color);
+  background-color: transparent;
+  transition: all .5s ease ,border-radius .2s ease;
+}
+.Button.MyTech{
+  bottom: -5%;
+  left: .5%;
+}
+.Button.WhoMe::before ,.Button.SeeProjects::before ,.Button.MyTech::before{
+  width: 600px;
+  height: 1.5px;
+  background-color: var(--Color);
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 101%;
+  transition: all .5s ease;
+}
+.Button.WhoMe::after ,.Button.SeeProjects::after ,.Button.MyTech::after{
+  margin: 0 4px;
+  content: "Who Iam";
+  position:absolute;
+  width: 250%;
+  left: 25%;
+  visibility: hidden;
+}
+.Button.SeeProjects::after{
+  content: "See Projects";
+}
+.Button.MyTech::after{
+  content: "My Tech";
+}
+.Button.WhoMe:hover ,.Button.SeeProjects:hover ,.Button.MyTech:hover{
+  padding-right: 70px;
+  border-radius: 5px;
+  background-color: var(--Color);
+  color: var(--BackgroundColor);
+}
+.Button.SeeProjects:hover{
+  padding-right: 85px;
+}
+.Button.WhoMe:hover::after ,.Button.SeeProjects:hover::after ,.Button.MyTech:hover::after{
+  left: 25%;
+  color: var(--BackgroundColor);
+  z-index: 1;
+  visibility: visible;
+}
+.Description.InlineBlock{
+  display: inline-block;
+  position:absolute;
+  bottom: 6px;
+  padding: 2.5px 30px;
+  right: 42.8%;
+}
+.About{
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  grid-template-rows: 1fr;
+  gap: 10em;
+  height: auto;
+  padding-top: 5%;
+}
+.SectionAlpha , .SectionBravo{
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+.Img{
+  width: 200px;
+  height: 350px;
+  object-fit: cover;
+  object-position: top;
+  position: absolute;
+  left: 40%;
+  top: 45.5%;
+  translate: -50% -50%;
+}
+.Sqare.AboutSqare{
+  width: 80%;
+  border-radius: 10px;
+  left: -5%;
+  height: 175px;
+  z-index: -1;
+  top: 45.3%;
+}
+.Sqare.AboutSqare::after{
+  content: "About Me";
+  font-size: 50px;
+  bottom: -42.5%;
+  right: 30%;
+}
+.Social{
+  position: relative;
+  width: 100%;
+  height: 250px;
+  margin: 0 auto;
+  translate: 0% 175%;
+  display: grid;
+  gap: 1em;
+  grid-template-columns: 1fr 1.5fr;
+  align-items: center;
+}
+.SocialContact{
+  list-style: none;
+  font-size: 13px;
+}
+.SocialContact li{
+  position: relative;
+}
+.QrCode{
+  background-color: var(--SpecialHeadingColor);
+  width: 100%;
+  text-align: center;
+  padding-top: 15px;
+  border-radius: 15px;
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+  height: 90%;
+  margin-top: 11.5%;
+}
+.QrCodeG{
+  width: 90%;
+  height: auto;
+}
+.SocialContact h3 ,.BottomOne{
+  position: relative;
+  display: inline-block;
+}
+.SocialContact h3::after ,.BottomOne::after{
+  position: absolute;
+  bottom: 0%;
+  background-color: var(--SpecialHeadingColor);
+  content: "";
+  width: 110%;
+  height: 30%;
+  left: 50%;
+  translate: -50% -50%;
+  border-radius: 1rem;
+  z-index: -1;
+}
+.SectionBravo{
+  padding: 0% 2%;
+  padding-top: 5%;
+  font-size: 13px;
+}
+.SectionBravo .Logo{
+  font-size: calc(18px * 1.5);
+}
+.SectionBravo .Logo::after{
+  bottom: -30%;
+  left: -5%;
+  font-size: 9px;
+}
+.SectionBravo .SpecialHead{
+  top: -4.5%;
+  left: -6%;
+}
+.SpecialName{
+  font-weight: bolder;
+  color: var(--BorderAndAnyShadowColor);
+  font-style: italic;
+  font-size: 15px;
+}
+.SectionCharli{
+  width: 90%;
+  display: grid;
+  height: auto;
+  padding: 1% 1%;
+  gap: 2em;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr;
+  grid-template-areas:
+    "Education Items"
+  ;
+  margin-top: 1em;
+}
+.SectionCharli .Education,
+.SectionCharli .ItemsUsed{
+  width: 95%;
+  height: 100%;
+  padding: 2% 2.5%;
+  font-size: 11px;
+  border-radius: 1rem;
+}
+.SectionCharli .Education{
+  grid-area: Education;
+}
+.SectionCharli .ItemsUsed{
+  grid-area: Items;
+}
+.SectionCharli .BottomOne{
+  display: inline-block;
+  margin-bottom: 0.75em;
+  font-size: 13px;
+}
+.SectionCharli .ItemsIcons{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5em;
+}
+.SvgIcon{
+  width: 30px;
+  background-color: var(--Color);
+  height: 30px;
+  padding: 4px;
+  border-radius: 6px;
+}
+.ProjectsAndExp{
+  margin-top: 49vh;
+}
+.ProjectsPlace{
+  display: flex;
+  width: 90%;
+  height: auto;
+  background-color: var(--Color);
+  padding: 2% 4%;
+  margin: 0 auto ;
+  margin-top: 2%;
+  border-radius: 5px;
+  justify-content: center;
+  gap: 1em;
+  flex-wrap: wrap;
+}
+.ProjectCard{
+  width: 350px;
+  height: 300px;
+  border-radius: 5px;
+  transition: all .2s ease;
+  position: relative;
+  box-shadow: 0px 0px 0px 0px transparent;
+}
+.ProjectCard:hover{
+  box-shadow: 2px 2px 10px .1px var(--BackgroundColor);
+}
+.ProjectImg{
+  width: 100%;
+  height: 50%;
+  border-radius: 5px;
+  border-bottom-right-radius: 0px;
+  border-bottom-left-radius: 0px;
+  object-fit: cover;
+  object-position: top;
+}
+.ProjectName{
+  position: absolute;
+  color: var(--BackgroundColor);
+  left: 25%;
+  top: 50%;
+  translate: -50% -50%;
+  font-size: calc(15px * 1.2);
+}
+.Description.Project{
+  width: 75%;
+  font-size: 11px;
+  padding: 1px 25px;
+  margin: 20px auto;
+  margin-left: 17.5px;
+  color: var(--BackgroundColor);
+  display: inline-block;
+}
+.Button.Project{
+  color: var(--BackgroundColor);
+}
+.TechSection .Logo{
+  left: 50%;
+  top: 1%;
+  translate: -50% -50%;
+}
+.TechSection .Logo::after{
+  left: 10%;
+  bottom: -30%;
+  translate: -50% -50%;
+}
+.Sqares{
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.Sqares::after{
+  width: 50px;
+  height: 50px;
+  content: "";
+  background-color: var(--SeacoudSpecailColor);
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  z-index: -1;
+  rotate: -40deg;
+}
+.Tech{
+  width: 100px;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background-color: var(--SpecialHeadingColor);
+  border-radius: 5px;
+}
+.Tech:hover img{
+  filter: blur(10px);
+}
+.Tech img{
+  width: 75px;
+  height: 75px;
+  filter: blur(0px);
+}
+.Tech h3{
+  position:absolute;
+  color: var(--BorderAndAnyShadowColor);
+  top: 40%;
+  left: 50%;
+  translate: -50% -50%;
+  font-size: 10px;
+  visibility: hidden;
+  transition: all .2s ease;
+}
+.Tech:hover h3{
+  visibility: visible;
+}
+.FlexTechSection{
+  display: flex;
+  width: 80%;
+  margin: 0 auto;
+  margin-top: 5%;
+  justify-content: center;
+  gap: 2em;
+  flex-wrap: wrap;
+}
+.BuiltWebsite .Description{
+  margin: 1% 1%;
+  width: auto;
+  display: inline-block;
+}
+span.Calm{
+  font-size: 10px;
+  font-style: italic;
+}
+.WebsiteForm{
+  position: relative;
+  width: 90%;
+  margin: 0 auto;
+  padding: 2% 2%;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  grid-template-rows: 1fr;
+  height: auto;
+  grid-template-areas: 
+    "Terms Form"
+  ;
+  gap: 2em;
+}
+.box.Submit{
+  width: 20%;
+  transition: all .2s ease;
+}
+.box.Submit:hover{
+  background-color: var(--SpecialHeadingColor);
+  color: var(--BackgroundColor);
+}
+.Styl{
+  position: relative;
+  padding: 2% 0%;
+}
+.TermsIn{
+  font-size: 10px;
+}
+.TermsIn ul{
+  padding: 1px 3%;
+}
+.TermsIn li{
+  list-style: armenian;
+}
+.TermsIn .SpecialName{
+  font-size: 10px;
+}
+.box{
+  background-color: var(--BackgroundColor);
+  color: var(--Color);
+  border: 1.5px solid var(--SpecialHeadingColor);
+  padding: 4px 20px;
+  width: 80%;
+  margin: 3px 0%;
+  font-size: 11px;
+  border-radius: 10px;
+  font-family: var(--MainFontFamily);
+  transition: all .5s ease;
+}
+.box:focus{
+  border: 1.5px solid var(--Color);
+}
+.box.message{
+  min-width: 80%;
+  max-width: 80%;
+  min-height: 150px;
+  max-height: 150px;
+  border-radius: 5px;
+}
+.Information{
+  text-align: center;
+}
+a.aText{
+  color: var(--BorderAndAnyShadowColor);
+  text-decoration: 1px underline;
+}
+.Footer{
+  padding: 2% 0%;
+  width: 100%;
+  margin-bottom: 0%;
+  margin-top: 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 9px;
+}
+.Footer a{
+  padding: 1px 10px;
+  border-radius: 3px;
+  width: 100%;
+}
+.Footer a:hover{
+  background-color: var(--SpecialHeadingColor);
+}
+.Footer .Logo{
+  font-size: 20px;
+}
+.Footer .Logo::after{
+  display: none;
+}
+.Sections ,.MySocialMedia{
+  display: flex;
+  flex-wrap: wrap;
+  height: auto;
+  width: 8%;
+  gap: 1em;
+  justify-content: center;
+}
+.DashboardHome{
+  display: grid;
+  justify-content: center;
+  align-items: center;
+}
