@@ -1,7 +1,8 @@
 import React from 'react'
+import { imgUrl } from '../imgs.js'
 
 function Tech(NOX) {
-  let Src = `src/Photes/${NOX.SRC}.svg`
+  let Src = imgUrl(`src/Photes/${NOX.SRC}.svg`)
   return (
     <div className='Tech'>
       <img src={Src} alt={NOX.NameOfTech} className='TechImg' />
