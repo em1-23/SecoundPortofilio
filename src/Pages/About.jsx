@@ -1,15 +1,16 @@
 import React from 'react'
+import { imgUrl } from '../imgs.js'
 import ProjectCard from './ProjectCard.jsx'
 
 function About() {
   return (
     <div className='Section About' id='About'>
       <div className="SectionAlpha">
-        <img src="src/Photes/IMG.png" alt="Nox's Photo" className='Img' />
+        <img src={imgUrl('src/Photes/IMG.png')} alt="Nox's Photo" className='Img' />
         <div className="Sqare AboutSqare"></div>
         <div className="Social">
           <div className="QrCode">
-            <img src="src/Photes/qrcode_github.com.png" alt="Github QrCode" className='QrCodeG' />
+            <img src={imgUrl('src/Photes/qrcode_github.com.png')} alt="Github QrCode" className='QrCodeG' />
           </div>
           <ul className="SocialContact">
             <h3>let's Work Together</h3>
@@ -37,11 +38,11 @@ function About() {
             <div className="ItemsUsed">
               <span className='BottomOne'>Items Used</span>
               <div className="ItemsIcons">
-                <img src="src/Photes/VSCode.svg" alt='Visaul Studio Code' className="SvgIcon" />
-                <img src="src/Photes/Figma.svg" alt='Figma' className="SvgIcon" />
-                <img src="src/Photes/Git.svg" alt='Git' className="SvgIcon" />
-                <img src="src/Photes/Gitlab.svg" alt='GitLab' className="SvgIcon" />
-                <img src="src/Photes/Docker.svg" alt='Docker' className="SvgIcon" />
+                <img src={imgUrl('src/Photes/VSCode.svg')} alt='Visaul Studio Code' className="SvgIcon" />
+                <img src={imgUrl('src/Photes/Figma.svg')} alt='Figma' className="SvgIcon" />
+                <img src={imgUrl('src/Photes/Git.svg')} alt='Git' className="SvgIcon" />
+                <img src={imgUrl('src/Photes/Gitlab.svg')} alt='GitLab' className="SvgIcon" />
+                <img src={imgUrl('src/Photes/Docker.svg')} alt='Docker' className="SvgIcon" />
               </div>
             </div>
             <a href="#ProjectsAndExp" className="Button SeeProjects">{'>'}</a>
