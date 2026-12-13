@@ -1,4 +1,5 @@
 import React from 'react'
+import { imgUrl } from '../imgs.js'
 
 function Header() {
   let NameOfUser;
@@ -24,7 +25,7 @@ function Header() {
       </ul>
       <div className="Ciricle Outline"></div>
       <div className="Sqare"></div>
-      <img src="src/Photes/IMG.png" alt="NOX's" className='HeaderImg' />
+      <img src={imgUrl('src/Photes/IMG.png')} alt="NOX's" className='HeaderImg' />
       <div className="Date">1 - 9 - 2009</div>
       <a className="Button WhoMe" href="#About">{'>'}</a>
       <h2 className='Description InlineBlock'>NOX</h2>
